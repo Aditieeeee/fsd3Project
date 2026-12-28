@@ -9,7 +9,7 @@ function AddStudent() {
   const handleSubmit = async (studentData) => {
     await createStudent(studentData);
 
-    navigate("/student");
+    navigate("/students");
   };
 
   return (

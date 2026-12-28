@@ -87,4 +87,4 @@ text-sm font-medium text-white hover:bg-blue-700"
  );
 }
 
-export default Student;
+export default Students;

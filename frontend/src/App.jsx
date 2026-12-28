@@ -5,7 +5,7 @@ import { ErrorBoundary } from "react-error-boundary";
 import AppLayout from "./layouts/AppLayout";
 
 const Dashboard = lazy(() => import("./pages/Dashboard"));
-const Student = lazy(() => import("./pages/Student"));
+const Student = lazy(() => import("./pages/Students"));
 const AddStudent = lazy(() => import("./pages/AddStudent"));
 const EditStudent = lazy(() => import("./pages/EditStudent"));
 

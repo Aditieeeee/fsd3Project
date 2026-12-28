@@ -5,7 +5,7 @@ import { ErrorBoundary } from "react-error-boundary";
 import AppLayout from "./layouts/AppLayout";
 
 const Dashboard = lazy(() => import("./pages/Dashboard"));
-const Student = lazy(() => import("./pages/Students"));
+const Students = lazy(() => import("./pages/Students"));
 const AddStudent = lazy(() => import("./pages/AddStudent"));
 const EditStudent = lazy(() => import("./pages/EditStudent"));
 
@@ -41,9 +41,9 @@ function App() {
         <Routes>
           <Route element={<AppLayout />}>
             <Route path="/" element={<Dashboard />} />
-            <Route path="/student" element={<Student />} />
-            <Route path="/student/add" element={<AddStudent />} />
-            <Route path="/student/edit/:id" element={<EditStudent />} />
+            <Route path="/students" element={<Students />} />
+            <Route path="/students/add" element={<AddStudent />} />
+            <Route path="/students/edit/:id" element={<EditStudent />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/" replace />} />
